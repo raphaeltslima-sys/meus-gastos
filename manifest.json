@@ -1,0 +1,17 @@
+{
+  "name": "Meu Controle de Gastos",
+  "short_name": "Gastos",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#F4F4F6",
+  "theme_color": "#6D28D9",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='110' fill='%236D28D9'/><text x='50%25' y='56%25' dominant-baseline='middle' text-anchor='middle' font-size='260' fill='white' font-family='sans-serif' font-weight='bold'>$</text></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
